@@ -1,6 +1,6 @@
 // La build sostituisce i due segnaposto con la versione e l'elenco dei file.
-const CACHE = 'cooking-vault-cb5b0544d0f9'
-const FILES = ["./","assets/index-4HGObHjW.js","assets/amatic-sc-latin-700-normal-CWCT83D-.woff2","assets/andika-latin-400-normal-CHUi-VR_.woff2","assets/andika-latin-700-normal-C99mtYFp.woff2","assets/index-NcBQGdnY.css","assets/shantell-sans-latin-wght-normal-C_5QLSX6.woff2","favicon.svg","icona-180.png","icona-192.png","icona-512.png","manifest.webmanifest"]
+const CACHE = 'cooking-vault-c933e49622ae'
+const FILES = ["./","assets/index-BNV8wkeA.js","assets/amatic-sc-latin-700-normal-CWCT83D-.woff2","assets/andika-latin-400-normal-CHUi-VR_.woff2","assets/andika-latin-700-normal-C99mtYFp.woff2","assets/index-oERd3_qD.css","assets/shantell-sans-latin-wght-normal-C_5QLSX6.woff2","favicon.svg","icona-180.png","icona-192.png","icona-512.png","manifest.webmanifest"]
 // I file sono uguali per tutti: un "Vary" del server non deve nascondere la copia salvata.
 const ANY = { ignoreVary: true, cacheName: CACHE }
 
