@@ -1,6 +1,6 @@
 // La build sostituisce i due segnaposto con la versione e l'elenco dei file.
-const CACHE = 'cooking-vault-c4091679f1a4'
-const FILES = ["./","assets/index-eN4dRMwK.js","assets/amatic-sc-latin-700-normal-CWCT83D-.woff2","assets/andika-latin-400-normal-CHUi-VR_.woff2","assets/andika-latin-700-normal-C99mtYFp.woff2","assets/index-tRaAvL-t.css","assets/shantell-sans-latin-wght-normal-C_5QLSX6.woff2","favicon.svg","icona-180.png","icona-192.png","icona-512.png","manifest.webmanifest"]
+const CACHE = 'cooking-vault-7e877e43bc17'
+const FILES = ["./","assets/index-CHXSGdcN.js","assets/amatic-sc-latin-700-normal-CWCT83D-.woff2","assets/andika-latin-400-normal-CHUi-VR_.woff2","assets/andika-latin-700-normal-C99mtYFp.woff2","assets/basi-D645dLFV.webp","assets/fermentati-CxGiY_MQ.webp","assets/forno-giorno-QVyMwx7v.webp","assets/forno-giorno-alto-wmzFyD1q.webp","assets/forno-notte-CRjLxSB9.webp","assets/forno-notte-alto-CrohrDRk.webp","assets/forno-sera-C4wOWKnI.webp","assets/forno-sera-alto-CQETmBek.webp","assets/index-BmmPCTfj.css","assets/pane-DSSegNzt.webp","assets/pasticceria-C7mo-47u.webp","assets/pizza-BjTkfm4K.webp","assets/shantell-sans-latin-wght-normal-C_5QLSX6.woff2","favicon.svg","icona-180.png","icona-192.png","icona-512.png","manifest.webmanifest"]
 // I file sono uguali per tutti: un "Vary" del server non deve nascondere la copia salvata.
 const ANY = { ignoreVary: true, cacheName: CACHE }
 
